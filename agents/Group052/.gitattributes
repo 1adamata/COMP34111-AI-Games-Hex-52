@@ -1,0 +1,7 @@
+# чтобы на Windows git не превратил переводы строк в CRLF (иначе build.sh не запустится на Linux)
+*.sh text eol=lf
+*.py text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+cmd.txt text eol=lf
+hexengine-rs binary

@@ -1,0 +1,13 @@
+[package]
+name = "hexengine-rs"
+version = "0.1.0"
+edition = "2021"
+
+# без внешних библиотек - сборке не нужен интернет
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
